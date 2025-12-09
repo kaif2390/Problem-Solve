@@ -1,0 +1,19 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "F:\\MinGW\\MinGW\\lib\\gcc\\mingw32\\9.2.0"
+                
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ],
+            "compilerPath": "F:\\MinGW\\MinGW\\bin\\gcc.exe",
+            "cppStandard": "c++20"
+        }
+    ],
+    "version": 4
+}

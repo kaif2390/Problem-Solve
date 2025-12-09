@@ -1,0 +1,1 @@
+{"name":"Local: problem","url":"f:\\BASIC DATA STRUCTURES\\problem.cpp","tests":[{"id":1734003988201,"input":"7\n-7 1 5 2 -4 3 0\n\n","output":"3"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\BASIC DATA STRUCTURES\\problem.cpp","group":"local","local":true}
